@@ -1,0 +1,7 @@
+jeffshop
+│
+├── index.html
+└── imagenes
+      ├── fresada.jpg
+      ├── sanjudas.jpg
+      └── kingkong.jpg
